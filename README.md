@@ -7,6 +7,7 @@ A collection of leetcode solutions!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0242-valid-anagram](https://github.com/hit2412/leetcode-solutions/tree/main/0242-valid-anagram/) | Easy |
+| [0705-design-hashset](https://github.com/hit2412/leetcode-solutions/tree/main/0705-design-hashset/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -37,6 +38,7 @@ A collection of leetcode solutions!
 | [0014-longest-common-prefix](https://github.com/hit2412/leetcode-solutions/tree/main/0014-longest-common-prefix/) | Easy |
 | [0088-merge-sorted-array](https://github.com/hit2412/leetcode-solutions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/hit2412/leetcode-solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0705-design-hashset](https://github.com/hit2412/leetcode-solutions/tree/main/0705-design-hashset/) | Easy |
 | [1929-concatenation-of-array](https://github.com/hit2412/leetcode-solutions/tree/main/1929-concatenation-of-array/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
@@ -63,4 +65,16 @@ A collection of leetcode solutions!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/hit2412/leetcode-solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0705-design-hashset](https://github.com/hit2412/leetcode-solutions/tree/main/0705-design-hashset/) | Easy |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0705-design-hashset](https://github.com/hit2412/leetcode-solutions/tree/main/0705-design-hashset/) | Easy |
+## Hash Function
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0705-design-hashset](https://github.com/hit2412/leetcode-solutions/tree/main/0705-design-hashset/) | Easy |
 <!---LeetCode Topics End-->
